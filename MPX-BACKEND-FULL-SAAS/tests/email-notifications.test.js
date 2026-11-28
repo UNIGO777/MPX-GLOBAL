@@ -210,11 +210,13 @@ describe('🔴 user-controlled names are escaped into the HTML', () => {
 });
 
 describe('branded layout', () => {
-  it('renders the navy canopy and carries no link anywhere', async () => {
+  it('renders the brand canopy and carries no link anywhere', async () => {
     await notifyWelcome({ user: { name: 'Sam', email: 's@b.com', role: 'buyer' }, org: ORG });
 
     const mail = lastMail();
-    expect(mail.html).toContain('#1A2E8F'); // brand navy band
+    // The canopy colour, from the web client's `primary-800` (2026-11-29 — the
+    // mail moved off the old blue). Asserted so a theme drift is caught here.
+    expect(mail.html).toContain('#8A0311');
     expect(mail.html).toContain('MPX GLOBAL');
     // No CTA button anywhere — adding one is a deliberate decision, not styling.
     expect(mail.html).not.toMatch(/<a\s/i);

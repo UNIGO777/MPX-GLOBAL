@@ -39,10 +39,24 @@ function cloudinaryTransform(url, transform) {
   return url && url.includes('/upload/') ? url.replace('/upload/', `/upload/${transform}/`) : url;
 }
 
+/**
+ * Taken from the web client's Tailwind scale (owner, 2026-11-29 — the mail was
+ * still on the old blue while every other surface is red).
+ *
+ * `band` / `tint` / `primary` map to `primary-800` / `primary-50` /
+ * `primary-600` there; the neutrals already matched the `ink` scale and are
+ * unchanged. The key kept its old name `navy` nowhere — it is `band` now,
+ * because a red band called navy is how the next person gets it wrong.
+ *
+ * Contrast was measured, not assumed, and every pair clears WCAG AA:
+ *   white on band 9.99 · strapline on band 7.82 (the blue it replaces was
+ *   7.27) · code on tint 9.03 · body on tint 9.46.
+ */
 const COLORS = {
-  navy: '#1A2E8F',
-  primary: '#2A4DE0',
-  tint: '#EAEEFF',
+  band: '#8A0311', // primary-800 — the header canopy and the OTP digits
+  bandText: '#FFDBDE', // primary-100 — the strapline inside that band
+  primary: '#CE061A', // primary-600 — the owner's action colour
+  tint: '#FFF0F1', // primary-50 — page ground and the OTP panel
   ink: '#000517',
   body: '#344054',
   muted: '#5A6B85',
@@ -73,7 +87,7 @@ function toPlainParagraph(text) {
 const STATUS_TONES = {
   success: { bg: '#E7F7EF', fg: '#05603A' },
   warning: { bg: '#FEF0DC', fg: '#93370D' },
-  info: { bg: COLORS.tint, fg: COLORS.navy },
+  info: { bg: COLORS.tint, fg: COLORS.band },
 };
 
 /**
@@ -127,7 +141,7 @@ export function renderEmail({ heading, paragraphs = [], code, expiryMinutes, sta
     ? `<tr><td style="padding:8px 0 24px 0">
          <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%">
            <tr><td align="center" style="background:${COLORS.tint};border-radius:12px;padding:24px 16px">
-             <div style="font-family:${FONT};font-size:34px;font-weight:700;letter-spacing:10px;color:${COLORS.navy};line-height:1">${escapeHtml(code)}</div>
+             <div style="font-family:${FONT};font-size:34px;font-weight:700;letter-spacing:10px;color:${COLORS.band};line-height:1">${escapeHtml(code)}</div>
              ${
                expiryMinutes
                  ? `<div style="font-family:${FONT};font-size:13px;color:${COLORS.muted};padding-top:10px">Expires in ${expiryMinutes} minute${expiryMinutes === 1 ? '' : 's'}</div>`
@@ -181,9 +195,9 @@ ${
     <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="600" style="width:100%;max-width:600px">
 
       <!-- navy canopy -->
-      <tr><td style="background:${COLORS.navy};border-radius:16px 16px 0 0;padding:28px 32px">
+      <tr><td style="background:${COLORS.band};border-radius:16px 16px 0 0;padding:28px 32px">
         ${canopyMark}
-        <div style="font-family:${FONT};font-size:11px;letter-spacing:2px;color:#C3CBFF;padding-top:10px">INSTITUTIONAL B2B NETWORK</div>
+        <div style="font-family:${FONT};font-size:11px;letter-spacing:2px;color:${COLORS.bandText};padding-top:10px">INSTITUTIONAL B2B NETWORK</div>
       </td></tr>
 
       <!-- white sheet -->
