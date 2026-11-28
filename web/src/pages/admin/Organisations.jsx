@@ -51,7 +51,7 @@ const PAGE_SIZE_DEFAULT = 20;
 const SIDE_OPTIONS = [
   { value: '', label: 'Any' },
   { value: 'buyer', label: 'Buyer side' },
-  { value: 'exporter', label: 'Exporter side' },
+  { value: 'exporter', label: 'Supplier side' },
   { value: 'both', label: 'Both sides' },
 ];
 
@@ -69,9 +69,9 @@ const STATE_OPTIONS = [
 /** The sides a company trades on — a badge, never a column (§7). */
 function SidesBadge({ sides }) {
   const label = sides?.buyer && sides?.exporter
-    ? 'Buyer + Exporter'
+    ? 'Buyer + Supplier'
     : sides?.exporter
-      ? 'Exporter'
+      ? 'Supplier'
       : sides?.buyer
         ? 'Buyer'
         : 'No side';
@@ -315,7 +315,7 @@ export function Organisations() {
           >
             {hasFilters
               ? 'Nothing matches those filters. Search matches from the start of a company name.'
-              : 'Companies appear here as soon as buyers and exporters sign up.'}
+              : 'Companies appear here as soon as buyers and suppliers sign up.'}
           </EmptyState>
         ) : (
           <>

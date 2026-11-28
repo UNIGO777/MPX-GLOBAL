@@ -189,7 +189,7 @@ export function ThreadView({
   const nameFor = (senderType) => {
     if (viewerSide !== 'staff') return senderType === viewerSide ? null : counterparty;
     if (senderType === 'buyer') return conversation?.buyerOrg?.name ?? 'Buyer';
-    if (senderType === 'exporter') return conversation?.exporterOrg?.name ?? 'Exporter';
+    if (senderType === 'exporter') return conversation?.exporterOrg?.name ?? 'Supplier';
     return null;
   };
 

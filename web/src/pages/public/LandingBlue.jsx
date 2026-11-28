@@ -72,11 +72,11 @@ import { PublicHeader } from '../../components/public/PublicHeader.jsx';
 const FAQS = [
   {
     q: 'What is MPX Global?',
-    a: 'MPX Global is a B2B marketplace connecting verified Indian exporters with international buyers. Discovery, verification, enquiries and real-time chat live on one platform, on web and mobile.',
+    a: 'MPX Global is a B2B marketplace connecting verified Indian suppliers with international buyers. Discovery, verification, enquiries and real-time chat live on one platform, on web and mobile.',
   },
   {
     q: 'How does seller verification work?',
-    a: 'An exporter submits business documents (registration, GST or personal ID, depending on the entity). Our team reviews them by hand and, once approved, a verified tick appears on the public profile. A profile is public from signup either way — verification adds trust, it never hides anyone.',
+    a: 'A supplier submits business documents (registration, GST or personal ID, depending on the entity). Our team reviews them by hand and, once approved, a verified tick appears on the public profile. A profile is public from signup either way — verification adds trust, it never hides anyone.',
   },
   {
     q: 'Is there a fee to join as a buyer?',
@@ -384,7 +384,7 @@ export function LandingBlue() {
                     Sign in
                   </Link>
                   <hr className="my-5 border-surface-border" />
-                  <p className="text-sm font-extrabold">Are you an exporter?</p>
+                  <p className="text-sm font-extrabold">Are you a supplier?</p>
                   <p className="mt-1.5 text-sm text-ink-600">
                     Your public profile goes live the day you register.
                   </p>
@@ -455,7 +455,7 @@ export function LandingBlue() {
         <section id="platform" className="border-y border-surface-border bg-white">
           <ul className="grid w-full grid-cols-1 gap-6 px-4 py-6 sm:grid-cols-3 sm:px-6 lg:px-10 xl:px-16">
             {[
-              { Icon: ShieldIcon, title: 'Human-verified exporters', body: 'A person reads the documents. Never an automated stamp.' },
+              { Icon: ShieldIcon, title: 'Human-verified suppliers', body: 'A person reads the documents. Never an automated stamp.' },
               { Icon: SparkleIcon, title: "Describe it, don't guess keywords", body: 'Plain language in, matching suppliers out.' },
               { Icon: ChatIcon, title: 'Talk to the supplier directly', body: 'Structured enquiry, then live chat. No email chains.' },
             ].map(({ Icon, title, body }) => (

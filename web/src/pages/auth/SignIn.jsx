@@ -74,7 +74,7 @@ export function SignIn() {
 
   return (
     <AuthLayout
-      headline="Where Indian exporters meet international buyers."
+      headline="Where Indian suppliers meet international buyers."
       sub="Sign in to discover verified suppliers, send enquiries, and talk to them directly."
     >
       {/* Mockup rhythm: 8px under the title, 24px from the sub-line to the form. */}

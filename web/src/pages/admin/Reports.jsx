@@ -24,7 +24,7 @@ import { BoxIcon, ChatIcon, ChevronDownIcon, DownloadIcon, HandshakeIcon, HelpIc
 const WINDOWS = [7, 30, 90];
 
 const AREAS = [
-  { key: 'verification', label: 'Verification', Icon: ShieldIcon, tone: 'bg-emerald-50 text-emerald-700', cols: ['verifications', 'documents', 'kycViews'], perms: ['buyer:approve', 'exporter:verify', 'kyc:view'] },
+  { key: 'verification', label: 'Verification', Icon: ShieldIcon, tone: 'bg-emerald-50 text-emerald-700', cols: ['verifications', 'documents', 'kycViews'], perms: ['buyer:approve', 'supplier:verify', 'kyc:view'] },
   { key: 'catalogue', label: 'Catalogue', Icon: BoxIcon, tone: 'bg-amber-50 text-amber-700', cols: ['takedowns', 'catalogue'], perms: ['product:takedown', 'category:manage'] },
   { key: 'chat', label: 'Chat moderation', Icon: ChatIcon, tone: 'bg-violet-50 text-violet-700', cols: ['chatModeration', 'chatReads'], perms: ['conversation:read', 'conversation:block', 'conversation:warn'] },
   { key: 'support', label: 'Support & notes', Icon: HelpIcon, tone: 'bg-sky-50 text-sky-700', cols: ['ticketReplies', 'ticketsResolved', 'notes'], perms: ['support:read'] },

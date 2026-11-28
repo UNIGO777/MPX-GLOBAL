@@ -684,14 +684,14 @@ export function BuyerHomeScreen({ navigation }) {
           nothing. */}
       <View style={styles.sellCard}>
         <Text style={styles.sellTitle}>Want to sell on MPX Global?</Text>
-        <Text style={styles.sellBody}>Join verified exporters expanding their business worldwide.</Text>
+        <Text style={styles.sellBody}>Join verified suppliers expanding their business worldwide.</Text>
         <PressScaleButton
-          onPress={notComingSoon('Exporter registration from the buyer app')}
-          accessibilityLabel="Register as Exporter"
+          onPress={notComingSoon('Supplier registration from the buyer app')}
+          accessibilityLabel="Register as Supplier"
           touchableStyle={styles.sellButtonTouchable}
           style={styles.sellButton}
         >
-          <Text style={styles.sellButtonText}>Register as Exporter</Text>
+          <Text style={styles.sellButtonText}>Register as Supplier</Text>
         </PressScaleButton>
       </View>
     </View>

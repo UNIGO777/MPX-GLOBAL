@@ -12,5 +12,5 @@ export const PORTALS = { buyer: 'buyer', exporter: 'exporter' };
 
 export const PORTAL_LABEL = {
   buyer: 'Buyer',
-  exporter: 'Exporter',
+  exporter: 'Supplier',
 };

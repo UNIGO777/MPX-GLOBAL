@@ -43,7 +43,7 @@ const PAGE_LIMIT = 20;
 function UnreadFlags({ unread, placeholder = false }) {
   const flags = [
     ['Buyer', unread?.buyer],
-    ['Exporter', unread?.exporter],
+    ['Supplier', unread?.exporter],
   ].filter(([, value]) => value);
 
   if (flags.length === 0) return placeholder ? <span className="text-xs text-ink-500">—</span> : null;

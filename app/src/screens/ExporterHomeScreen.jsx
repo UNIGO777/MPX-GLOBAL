@@ -116,7 +116,7 @@ export function ExporterHomeScreen({ navigation }) {
   );
 
   const { loading, error, org, products, counts, caps, unread } = state;
-  const portalLabel = PORTAL_LABEL[role] ?? 'Exporter';
+  const portalLabel = PORTAL_LABEL[role] ?? 'Supplier';
   // This is the seller's OWN organisation read, not a public projection, so
   // the raw status is legitimately available here — it is what the
   // verification hub needs to distinguish pending from rejected. The public

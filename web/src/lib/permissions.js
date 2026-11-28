@@ -17,7 +17,7 @@ export const PERMISSION_GROUPS = [
     group: 'Verification',
     items: [
       { value: 'buyer:approve', label: 'Approve buyers', help: 'Decide on buyer verification' },
-      { value: 'exporter:verify', label: 'Verify exporters', help: 'Decide on exporter verification' },
+      { value: 'supplier:verify', label: 'Verify suppliers', help: 'Decide on supplier verification' },
       { value: 'kyc:view', label: 'View KYC documents', help: 'Open submitted identity documents (access is audited)' },
     ],
   },
@@ -96,7 +96,7 @@ export const PERMISSION_REQUIRES = {
   // The verification queue and the KYC screen both load the company record
   // (owner, 2026-09-25). The server enforces all of these when saving too.
   'buyer:approve': 'organisation:read',
-  'exporter:verify': 'organisation:read',
+  'supplier:verify': 'organisation:read',
   'kyc:view': 'organisation:read',
 };
 

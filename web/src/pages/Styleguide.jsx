@@ -111,7 +111,7 @@ export function Styleguide() {
             options={[
               { value: '', label: 'All roles' },
               { value: 'buyer', label: 'Buyer' },
-              { value: 'exporter', label: 'Exporter' },
+              { value: 'exporter', label: 'Supplier' },
             ]}
           />
         </div>

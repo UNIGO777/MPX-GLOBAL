@@ -97,11 +97,11 @@ import { PublicHeader } from '../../components/public/PublicHeader.jsx';
 const FAQS = [
   {
     q: 'What is MPX Global?',
-    a: 'MPX Global is a B2B marketplace connecting verified Indian exporters with international buyers. Discovery, verification, enquiries and real-time chat live on one platform, on web and mobile.',
+    a: 'MPX Global is a B2B marketplace connecting verified Indian suppliers with international buyers. Discovery, verification, enquiries and real-time chat live on one platform, on web and mobile.',
   },
   {
     q: 'How does seller verification work?',
-    a: 'An exporter submits business documents (registration, GST or personal ID, depending on the entity). Our team reviews them by hand and, once approved, a verified tick appears on the public profile. A profile is public from signup either way — verification adds trust, it never hides anyone.',
+    a: 'A supplier submits business documents (registration, GST or personal ID, depending on the entity). Our team reviews them by hand and, once approved, a verified tick appears on the public profile. A profile is public from signup either way — verification adds trust, it never hides anyone.',
   },
   {
     q: 'Is there a fee to join as a buyer?',
@@ -323,7 +323,7 @@ export function Landing5() {
               <p className="mt-3 max-w-xl text-pretty text-[14.5px] leading-relaxed text-ink-700 max-[359px]:text-[13.5px] sm:mt-5 sm:text-lg">
                 Describe what you need — material, quantity, specification, destination. Our AI
                 matches you with{' '}
-                <span className="font-semibold text-ink-900">verified Indian exporters</span> who can
+                <span className="font-semibold text-ink-900">verified Indian suppliers</span> who can
                 supply it.
               </p>
 
@@ -514,7 +514,7 @@ export function Landing5() {
             <p aria-hidden="true" className="mt-6 flex items-center justify-center gap-3 text-[11px] font-semibold uppercase tracking-[0.16em] text-ink-500 sm:mt-5">
               <span>Manufacturers</span>
               <span className="h-1 w-1 rounded-full bg-primary-500" />
-              <span>Exporters</span>
+              <span>Suppliers</span>
               <span className="h-1 w-1 rounded-full bg-primary-500" />
               <span>Buyers</span>
             </p>

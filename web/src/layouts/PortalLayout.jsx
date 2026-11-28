@@ -16,7 +16,7 @@ import { useAuth } from '../auth/AuthContext.jsx';
  * fetch serves the whole session's navigation. `subline` remains as an
  * explicit override only.
  */
-const ROLE_LABELS = { buyer: 'Buyer', exporter: 'Exporter' };
+const ROLE_LABELS = { buyer: 'Buyer', exporter: 'Supplier' };
 
 export function PortalLayout({ nav, subline, wide = false, children }) {
   const { user } = useAuth();

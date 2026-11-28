@@ -255,7 +255,7 @@ export function ProductMonitoring() {
       { label: 'View details', Icon: ShieldIcon, onSelect: () => setDetail(p) },
       { label: 'View chats', Icon: ChatIcon, onSelect: () => navigate(cp(`/admin/conversations?productId=${p.id}`)) },
       p.seller?.orgId && {
-        label: 'Open exporter',
+        label: 'Open supplier',
         Icon: BuildingIcon,
         onSelect: () => navigate(cp(`/admin/organisations/${p.seller.orgId}`)),
       },
@@ -374,7 +374,7 @@ export function ProductMonitoring() {
           {seller && (
             <span className="inline-flex h-10 shrink-0 items-center gap-2 whitespace-nowrap rounded-full border border-primary-600 bg-primary-50 pl-3.5 pr-2 text-[13px] font-semibold text-primary-700">
               {sellerName ? (
-                <>Exporter: <span className="font-medium">{sellerName}</span></>
+                <>Supplier: <span className="font-medium">{sellerName}</span></>
               ) : (
                 <>
                   One exporter
@@ -384,7 +384,7 @@ export function ProductMonitoring() {
               <button
                 type="button"
                 onClick={() => setFilter({ seller: '' })}
-                aria-label="Show every exporter's products"
+                aria-label="Show every supplier's products"
                 className="rounded-full p-1 hover:bg-primary-100"
               >
                 <XIcon className="h-3.5 w-3.5" />
@@ -754,7 +754,7 @@ export function ProductMonitoring() {
 
             {/* The exporter — where an investigation goes next. */}
             <section>
-              <h3 className="mb-2 text-[12px] font-semibold text-ink-500">Exporter</h3>
+              <h3 className="mb-2 text-[12px] font-semibold text-ink-500">Supplier</h3>
               <div className="overflow-hidden rounded-xl border border-surface-border">
                 <div className="flex items-center gap-3 p-3.5">
                   <CompanyAvatar name={detail.seller?.name ?? '?'} logo={detail.seller?.logo} size="lg" />

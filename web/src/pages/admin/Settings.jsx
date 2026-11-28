@@ -346,7 +346,7 @@ function SupportContactSetting({ form, data, set, problems }) {
       title="Support contact"
       aside={(
         <>
-          <p>How buyers and exporters reach you. It appears on the Help page and at the foot of every email the platform sends.</p>
+          <p>How buyers and suppliers reach you. It appears on the Help page and at the foot of every email the platform sends.</p>
           <p>The Terms and Privacy pages also point people to it.</p>
         </>
       )}

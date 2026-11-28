@@ -888,7 +888,7 @@ export function Search() {
                   {results.isSuccess
                     ? type === 'supplier'
                       ? `${total} supplier${total === 1 ? '' : 's'} on MPX`
-                      : `${total} listing${total === 1 ? '' : 's'} from exporters on MPX`
+                      : `${total} listing${total === 1 ? '' : 's'} from suppliers on MPX`
                     : ' '}
                 </p>
               </>

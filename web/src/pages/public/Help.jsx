@@ -192,7 +192,7 @@ function topicsFor(side) {
   if (!side) {
     return [
       { to: '/signup/buyer', Icon: UserIcon, title: 'Buying on MPX Global', text: 'Create a free buyer account to enquire and chat with suppliers.' },
-      { to: '/signup/exporter', Icon: BoxIcon, title: 'Selling on MPX Global', text: 'Register as an exporter — your profile is public the day you join.' },
+      { to: '/signup/exporter', Icon: BoxIcon, title: 'Selling on MPX Global', text: 'Register as a supplier — your profile is public the day you join.' },
       { to: '/search', Icon: SearchIcon, title: 'Finding suppliers', text: 'Search products and suppliers, or describe what you need to AI search.' },
       { href: '/#how-it-works', Icon: BadgeCheckIcon, title: 'The verified tick', text: 'What the tick means, and how a person on our team checks it.' },
       faq,

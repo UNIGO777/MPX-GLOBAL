@@ -108,7 +108,7 @@ export function ExporterSignup() {
       <p className="text-[13px] font-semibold uppercase tracking-widest text-primary-600">
         Step 1 of 5
       </p>
-      <h2 className="mt-1 text-[28px] font-bold text-ink-900">Create your exporter account</h2>
+      <h2 className="mt-1 text-[28px] font-bold text-ink-900">Create your supplier account</h2>
       <p className="mt-2 text-sm text-muted">
         Start with your details — your company comes next.
       </p>

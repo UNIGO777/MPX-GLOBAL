@@ -80,9 +80,9 @@ const PROMOS = [
     id: 'agriculture',
     eyebrow: 'Grains, pulses & spices',
     title: 'Agriculture',
-    subtitle: 'Listed by Indian exporters with grade, packaging size and shelf life on every product.',
+    subtitle: 'Listed by Indian suppliers with grade, packaging size and shelf life on every product.',
     cta: { label: 'Browse agriculture', to: '/category/agriculture' },
-    secondary: { label: 'Verified exporters', to: '/search?type=supplier' },
+    secondary: { label: 'Verified suppliers', to: '/search?type=supplier' },
     image: '/promo-agriculture.avif',
   },
   {

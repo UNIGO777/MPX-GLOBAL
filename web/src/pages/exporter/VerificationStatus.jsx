@@ -195,7 +195,7 @@ export function VerificationStatus() {
     ? [countryName(profile.country), profile.entityType ? `${ENTITY_LABELS[profile.entityType]} account` : null]
         .filter(Boolean)
         .join(' · ')
-    : 'Your exporter account on MPX Global';
+    : 'Your supplier account on MPX Global';
 
   return (
     <PortalLayout nav={EXPORTER_NAV} subline={profile?.name} wide>

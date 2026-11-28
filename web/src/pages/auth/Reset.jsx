@@ -156,7 +156,7 @@ export function Reset() {
               <p className="text-[13px] text-muted">
                 Resetting the password for your{' '}
                 <span className="font-semibold text-ink-900">
-                  {carriedPortal === 'exporter' ? 'Exporter' : 'Buyer'}
+                  {carriedPortal === 'exporter' ? 'Supplier' : 'Buyer'}
                 </span>{' '}
                 account.
               </p>

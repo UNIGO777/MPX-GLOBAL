@@ -93,8 +93,8 @@ function greetingFor(hour) {
 }
 
 function sidesLabel(sides) {
-  if (sides?.both) return 'Buyer + Exporter';
-  if (sides?.exporter) return 'Exporter';
+  if (sides?.both) return 'Buyer + Supplier';
+  if (sides?.exporter) return 'Supplier';
   if (sides?.buyer) return 'Buyer';
   return 'No side';
 }
@@ -344,7 +344,7 @@ export function Dashboard() {
   const canOrgs = can(me, 'organisation:read');
   const canConvs = can(me, 'conversation:read');
   const canAudit = can(me, 'audit:read');
-  const canVerify = can(me, 'buyer:approve', 'exporter:verify');
+  const canVerify = can(me, 'buyer:approve', 'supplier:verify');
   const canSupport = can(me, 'support:read');
   const canLeads = can(me, 'lead:manage');
 
@@ -425,7 +425,7 @@ export function Dashboard() {
 
   const ACTIONS = [
     { key: 'pendingBuyerVerifications', label: 'Buyer verifications', hint: 'Submitted, awaiting review' },
-    { key: 'pendingExporterVerifications', label: 'Exporter verifications', hint: 'Submitted, awaiting review' },
+    { key: 'pendingExporterVerifications', label: 'Supplier verifications', hint: 'Submitted, awaiting review' },
     { key: 'rejectedAwaitingResubmit', label: 'Rejected, awaiting resubmit', hint: 'Waiting on the company, not on staff' },
     { key: 'blockedProducts', label: 'Products taken down', tone: 'danger', hint: 'Hidden from the public catalogue' },
     {
@@ -549,7 +549,7 @@ export function Dashboard() {
       Icon: UsersIcon,
       label: 'Accounts',
       value: totals.users,
-      hint: 'buyers, exporters & staff',
+      hint: 'buyers, suppliers & staff',
       accent: { icon: 'text-ink-500', label: 'text-ink-700' },
       href: cp('/admin/users'),
     },

@@ -123,7 +123,7 @@ function Terms() {
           that your description, specifications, pricing and minimum order quantity are accurate,
           and that you hold the rights to the images you upload.
         </p>
-        <p>An unverified exporter may keep a limited number of live listings. Verification lifts that limit.</p>
+        <p>An unverified supplier may keep a limited number of live listings. Verification lifts that limit.</p>
         <p>You must not use MPX Global to:</p>
         <Bullets
           items={[
@@ -237,7 +237,7 @@ function Privacy() {
         <Bullets
           items={[
             'running your account, signing you in, and verifying your email and mobile with one-time codes',
-            'showing your company and listings to buyers — for exporters this is the point of the platform',
+            'showing your company and listings to buyers — for suppliers this is the point of the platform',
             'reviewing verification documents and deciding whether to grant the tick',
             'delivering enquiries, chat messages and the notifications you have enabled',
             'interpreting your AI search text so we can find matching listings',

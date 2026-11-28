@@ -17,7 +17,7 @@ export function AuthLayout({
   // Optional narrative extras — the buyer-signup design adds a green-ticked
   // benefit list and its own closing line; the shorter screens pass neither.
   bullets,
-  footNote = 'Trusted by exporters and buyers across 20+ categories.',
+  footNote = 'Trusted by suppliers and buyers across 20+ categories.',
   wide = false,
   children,
 }) {

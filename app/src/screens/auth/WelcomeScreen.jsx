@@ -59,7 +59,7 @@ export function WelcomeScreen({ navigation }) {
             />
             <RadioCard
               icon="business-outline"
-              title="I'm an exporter"
+              title="I'm a supplier"
               description="I want to sell to international buyers"
               onPress={() => choosePortal('exporter')}
               accessibilityRole="button"
@@ -69,7 +69,7 @@ export function WelcomeScreen({ navigation }) {
           {/* §A21: the same email may hold one buyer AND one exporter account.
               Saying so here prevents the "I already have an account" dead end on
               the other portal's login screen. */}
-          <Text style={styles.note}>You can have both a buyer and an exporter account.</Text>
+          <Text style={styles.note}>You can have both a buyer and a supplier account.</Text>
         </ScrollView>
       </View>
     </View>

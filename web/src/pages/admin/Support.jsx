@@ -53,7 +53,7 @@ const STATUS_OPTIONS = [
 const SIDE_OPTIONS = [
   { value: '', label: 'Any' },
   { value: 'buyer', label: 'Buyers' },
-  { value: 'exporter', label: 'Exporters' },
+  { value: 'exporter', label: 'Suppliers' },
 ];
 const LOG_ACTIONS = [
   { value: '', label: 'Any' },

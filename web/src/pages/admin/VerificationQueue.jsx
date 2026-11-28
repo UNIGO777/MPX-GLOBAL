@@ -65,7 +65,7 @@ export function VerificationQueue() {
     return () => { document.title = previous; };
   }, []);
 
-  const canDecide = tab === 'exporter' ? can(me, 'exporter:verify') : can(me, 'buyer:approve');
+  const canDecide = tab === 'exporter' ? can(me, 'supplier:verify') : can(me, 'buyer:approve');
 
   /**
    * TanStack Query rather than a fetch in an effect (`web-frontend.md` mandates
@@ -130,7 +130,7 @@ export function VerificationQueue() {
     setActionError(null);
     setProcessing(org.id);
     try {
-      const sidePath = tab === 'exporter' ? 'exporters' : 'buyers';
+      const sidePath = tab === 'exporter' ? 'suppliers' : 'buyers';
       if (org.kind === 'change') {
         if (action === 'approve') await adminApi.approveChange(sidePath, org.id);
         else await adminApi.rejectChange(sidePath, org.id, reasonText);
@@ -227,7 +227,7 @@ export function VerificationQueue() {
         className="mb-4 inline-flex w-full rounded-full border border-ink-200 bg-white p-1 shadow-sm sm:w-auto"
       >
         {[
-          { key: 'exporter', label: 'Exporters' },
+          { key: 'exporter', label: 'Suppliers' },
           { key: 'buyer', label: 'Buyers' },
         ].map((t) => {
           const on = tab === t.key;

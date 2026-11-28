@@ -82,7 +82,7 @@ const CARDS = [
 
 const TICKER = [
   "Every verified company's documents were checked by a person on our team",
-  'Describe what you need and our AI matches you with exporters who can supply it',
+  'Describe what you need and our AI matches you with suppliers who can supply it',
   'Enquire and chat with suppliers directly — no brokers in between',
   'Public supplier profiles, with the verified tick earned by review',
 ];

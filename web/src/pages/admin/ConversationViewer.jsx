@@ -208,7 +208,7 @@ export function ConversationViewer() {
     <>
       <dl>
         <PartyRow label="Buyer" org={conversation?.buyerOrg} />
-        <PartyRow label="Exporter" org={conversation?.exporterOrg} />
+        <PartyRow label="Supplier" org={conversation?.exporterOrg} />
         <RailRow label="Product">
           {conversation?.product?.slug ? (
             <Link
@@ -258,7 +258,7 @@ export function ConversationViewer() {
         <RailRow label="Latest message">
           <span className="flex flex-wrap gap-1.5">
             <SeenChip who="Buyer" unseen={conversation?.unread?.buyer} />
-            <SeenChip who="Exporter" unseen={conversation?.unread?.exporter} />
+            <SeenChip who="Supplier" unseen={conversation?.unread?.exporter} />
           </span>
         </RailRow>
         <RailRow label="Started">{formatDate(conversation?.createdAt)}</RailRow>

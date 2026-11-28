@@ -75,6 +75,13 @@ const PAGE_SIZE = 12;
 
 /* Keyed by how many stats survived the `.filter(Boolean)` below, so the strip
    never leaves a dangling empty column on desktop. */
+/* Who issues each registration — the context a buyer needs to judge it, and
+   the line a scanned certificate would otherwise have carried. */
+const CERTIFICATE_ISSUER = {
+  gst: 'Goods and Services Tax, Government of India',
+  udyam: 'Ministry of MSME, Government of India',
+};
+
 const STAT_COLUMNS = {
   3: 'lg:grid-cols-3',
   4: 'lg:grid-cols-4',
@@ -411,27 +418,49 @@ export function SupplierProfile() {
             </section>
           )}
 
-          {/* --- Registrations (owner, 2026-10-30). The CLAIM a certificate
-              proves plus the number a buyer can verify — never the document.
-              A GSTIN must by law be displayed at the registered premises and
-              on every invoice and is checkable on the GST portal, so this
-              discloses nothing the company does not already show. The PAN,
-              address, mobile, email and social category that sit on the same
-              certificate are not extracted anywhere. --- */}
+          {/* --- Certificates (owner, 2026-10-31, against an Alibaba reference
+              showing amfori BSCI / SGS / OEKO-TEX scans).
+              🔴 WHY THESE ARE CARDS AND NOT SCANNED DOCUMENTS. The reference's
+              certificates are third-party AUDIT certificates: they describe a
+              factory's compliance and carry no personal data, which is exactly
+              why they are made to be shown to buyers. The documents these
+              companies actually filed are GST and Udyam REGISTRATION
+              certificates — tax and MSME records carrying the owner's mobile,
+              email, PAN, full street address and social category. Publishing
+              those scans would put all of that on a public page, which
+              CLAUDE.md #4 and this projection's whitelist both forbid.
+              So the certificate's CLAIM and its verifiable number are shown,
+              and the scan is not. A GSTIN must by law be displayed at the
+              registered premises and printed on every invoice, and anyone can
+              check it on the GST portal — it discloses nothing the company is
+              not already required to show. The PAN beside it on the same page
+              is never extracted, so it cannot appear here.
+              An audit certificate would belong in this section as a document;
+              none of these suppliers has one on file. --- */}
           {!seller.isPending && s.certifications?.length > 0 && (
             <section className="mt-8">
-              <h2 className="mb-4 text-xl font-bold text-ink-900 sm:text-2xl">Registrations</h2>
-              <ul className="grid gap-3 sm:grid-cols-2">
+              <h2 className="mb-4 text-xl font-bold text-ink-900 sm:text-2xl">Certificates</h2>
+              <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
                 {s.certifications.map((c) => (
                   <li
                     key={c.type}
-                    className="flex items-center gap-3 rounded-2xl border border-surface-border bg-white px-5 py-4 shadow-card"
+                    className="flex flex-col rounded-2xl border border-surface-border bg-white p-5 shadow-card"
                   >
-                    <ShieldIcon className="h-5 w-5 shrink-0 text-success-600" aria-hidden="true" />
-                    <div className="min-w-0">
-                      <p className="text-sm font-bold text-ink-900">{c.label}</p>
-                      <p className="truncate font-mono text-xs text-muted">{c.number}</p>
+                    <div className="flex items-start gap-3">
+                      <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-success-50">
+                        <ShieldIcon className="h-5 w-5 text-success-600" aria-hidden="true" />
+                      </span>
+                      <div className="min-w-0 flex-1">
+                        <p className="text-sm font-bold text-ink-900">{c.label}</p>
+                        <p className="mt-0.5 text-xs text-muted">{CERTIFICATE_ISSUER[c.type]}</p>
+                      </div>
                     </div>
+                    <dl className="mt-4 border-t border-surface-border pt-3">
+                      <dt className="text-[11px] font-medium uppercase tracking-wide text-muted">
+                        Registration number
+                      </dt>
+                      <dd className="mt-1 break-all font-mono text-sm font-semibold text-ink-900">{c.number}</dd>
+                    </dl>
                   </li>
                 ))}
               </ul>

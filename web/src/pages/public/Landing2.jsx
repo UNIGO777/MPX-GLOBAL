@@ -115,11 +115,11 @@ import { PublicHeader } from '../../components/public/PublicHeader.jsx';
 const FAQS = [
   {
     q: 'What is MPX Global?',
-    a: 'MPX Global is a B2B marketplace connecting verified Indian exporters with international buyers. Discovery, verification, enquiries and real-time chat live on one platform, on web and mobile.',
+    a: 'MPX Global is a B2B marketplace connecting verified Indian suppliers with international buyers. Discovery, verification, enquiries and real-time chat live on one platform, on web and mobile.',
   },
   {
     q: 'How does seller verification work?',
-    a: 'An exporter submits business documents (registration, GST or personal ID, depending on the entity). Our team reviews them by hand and, once approved, a verified tick appears on the public profile. A profile is public from signup either way — verification adds trust, it never hides anyone.',
+    a: 'A supplier submits business documents (registration, GST or personal ID, depending on the entity). Our team reviews them by hand and, once approved, a verified tick appears on the public profile. A profile is public from signup either way — verification adds trust, it never hides anyone.',
   },
   {
     q: 'Is there a fee to join as a buyer?',
@@ -610,7 +610,7 @@ export function Landing2() {
                 {
                   Icon: BadgeCheckIcon,
                   title: 'Sellers are visible from day one',
-                  body: 'An exporter\u2019s public profile goes live the moment they register. Verification adds the tick \u2014 it is not a gate to being found.',
+                  body: 'A supplier\u2019s public profile goes live the moment they register. Verification adds the tick \u2014 it is not a gate to being found.',
                 },
                 {
                   Icon: SparkleIcon,

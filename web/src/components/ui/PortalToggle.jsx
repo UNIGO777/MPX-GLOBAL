@@ -11,7 +11,7 @@ import { useRef } from 'react';
  */
 const PORTALS = [
   { value: 'buyer', label: 'Buyer' },
-  { value: 'exporter', label: 'Exporter' },
+  { value: 'exporter', label: 'Supplier' },
 ];
 
 export function PortalToggle({ value, onChange, disabled }) {

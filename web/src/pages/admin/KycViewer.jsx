@@ -156,9 +156,9 @@ export function KycViewer() {
   const doc = docs[selected] ?? null;
 
   const decidableSide = data?.exporterSide ? 'exporter' : data?.buyerSide ? 'buyer' : null;
-  const sidePath = decidableSide === 'exporter' ? 'exporters' : 'buyers';
+  const sidePath = decidableSide === 'exporter' ? 'suppliers' : 'buyers';
   const hasReviewPerm =
-    decidableSide && can(me, decidableSide === 'exporter' ? 'exporter:verify' : 'buyer:approve');
+    decidableSide && can(me, decidableSide === 'exporter' ? 'supplier:verify' : 'buyer:approve');
   // What this screen is deciding: a first-time submission, or a verified
   // company's pending profile change (2026-08-19). Never both — the states
   // are mutually exclusive by construction.

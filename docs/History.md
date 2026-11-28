@@ -175,6 +175,22 @@ modules (Modules 2–8) beyond what's above. *(Removed from this list 2026-07-30
 ---
 
 ## Change log (append newest at the top — one entry per meaningful step)
+- **2026-10-31 — Supplier page section renamed to "Certificates" (web + app), still showing the
+  claim rather than the scan.**
+  Owner sent an Alibaba certificates strip (amfori BSCI, SGS Scope Certificate, OEKO-TEX Standard
+  100) and asked for documents shown that way, under that heading.
+  - 🔴 **The reference is a different class of document, and the folders prove it.** Those are
+    third-party AUDIT certificates: they describe a factory's compliance and carry no personal
+    data, which is why they are made to be shown to buyers. A filename scan of all 151 PDFs in
+    `~/Documents/Client Folders` found **ISO 0 · BSCI 0 · SGS 0 · OEKO-TEX 0 · REACH 0 · IEC 0 ·
+    trademark 0 · FSSAI 0** — and **GST 87, Udyam/MSME ~29, one PAN card, one Articles of
+    Association**. There is no audit certificate on file to show, and what is on file is tax and
+    MSME registration carrying the owner's mobile, email, PAN, street address and social category.
+  - So the section is named **Certificates** as asked and renders each registration as a document
+    card — label, issuing authority, and the verifiable registration number — and the scan stays
+    private. Mirrored on the app.
+  - An audit certificate WOULD belong here as a document. Nothing blocks that except there being
+    none, and no upload path for a supplier to add one.
 - **2026-10-30 — Data seed scripts removed from the backend (owner).**
   Deleted: `supplier-products.js`, `upload-seed-photos.js`, `supplier-photos.data.js`,
   `supplier-photos.manifest.json`, `office-photos.js`, `registration-numbers.js`,

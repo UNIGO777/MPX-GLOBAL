@@ -63,7 +63,7 @@ export function fromReal(s) {
     name: s.name,
     location: countryName(s.country) ?? s.country,
     country: s.country,
-    tagline: s.description || 'Verified exporter on MPX Global.',
+    tagline: s.description || 'Verified supplier on MPX Global.',
     category: null,
     specialities: [],
     highlight:

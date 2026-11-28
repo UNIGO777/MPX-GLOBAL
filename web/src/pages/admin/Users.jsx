@@ -59,12 +59,12 @@ import { cp } from '../../lib/consolePath.js';
  * the SERVER decides who is in this directory and the count in the header is
  * the truth rather than a page-local guess.
  */
-const MARKETPLACE_ROLES = 'buyer,exporter';
+const MARKETPLACE_ROLES = 'buyer,supplier';
 
 const ROLE_OPTIONS = [
   { value: '', label: 'Any' },
   { value: 'buyer', label: 'Buyer' },
-  { value: 'exporter', label: 'Exporter' },
+  { value: 'exporter', label: 'Supplier' },
 ];
 
 const KYC_OPTIONS = [
@@ -81,7 +81,7 @@ function initials(name = '') {
 
 const ROLE_LABELS = {
   buyer: 'Buyer',
-  exporter: 'Exporter',
+  exporter: 'Supplier',
   employee: 'Employee',
   superadmin: 'Super Admin',
 };
@@ -532,7 +532,7 @@ export function Users() {
   const emptyLine = () => {
     const scope = [
       filters.kycStatus ? kycLabel.toLowerCase() : null,
-      filters.role ? `${roleLabel.toLowerCase()}s` : 'buyers or exporters',
+      filters.role ? `${roleLabel.toLowerCase()}s` : 'buyers or suppliers',
     ]
       .filter(Boolean)
       .join(' ');

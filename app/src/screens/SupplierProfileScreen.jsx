@@ -15,6 +15,13 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { Ionicons } from '@expo/vector-icons';
 
 import { catalogueApi } from '../api/catalogue.js';
+
+/* Mirrors web's `CERTIFICATE_ISSUER` — the context a buyer needs to judge a
+   registration, and the line a scanned certificate would otherwise carry. */
+const CERTIFICATE_ISSUER = {
+  gst: 'Goods and Services Tax, Government of India',
+  udyam: 'Ministry of MSME, Government of India',
+};
 import { findCountry } from '../constants/countries.js';
 import { useAuth } from '../context/AuthContext.jsx';
 import { EmptyState, ErrorState, Skeleton } from '../components/Feedback.jsx';
@@ -239,18 +246,22 @@ export function SupplierProfileScreen({ navigation, route }) {
         {supplier.description ? <Text style={styles.description}>{supplier.description}</Text> : null}
       </View>
 
-      {/* Registrations (owner, 2026-10-30) — the claim a certificate proves
-          plus the number a buyer can verify, never the document. The PAN,
-          address, mobile and social category printed on the same certificate
-          are not extracted anywhere, so they cannot reach this screen. */}
+      {/* Certificates (owner, 2026-10-31) — the claim each certificate proves
+          plus the number a buyer can verify, never the scan. The reference the
+          owner sent showed third-party AUDIT certificates, which carry no
+          personal data; what these companies filed are GST and Udyam
+          REGISTRATION certificates, which carry the owner's mobile, email,
+          PAN, address and social category. None of that is extracted
+          anywhere, so it cannot reach this screen. Mirrors web. */}
       {supplier.certifications?.length ? (
         <View style={styles.certBlock}>
-          <Text style={styles.sectionHeading}>Registrations</Text>
+          <Text style={styles.sectionHeading}>Certificates</Text>
           {supplier.certifications.map((c) => (
             <View key={c.type} style={styles.certRow}>
               <Ionicons name="shield-checkmark" size={18} color={colors.success} accessible={false} />
               <View style={styles.certText}>
                 <Text style={styles.certLabel}>{c.label}</Text>
+                <Text style={styles.certIssuer}>{CERTIFICATE_ISSUER[c.type]}</Text>
                 <Text style={styles.certNumber}>{c.number}</Text>
               </View>
             </View>
@@ -409,6 +420,7 @@ const styles = StyleSheet.create({
   },
   certText: { flex: 1 },
   certLabel: { ...typography.bodyStrong, color: colors.ink[900] },
+  certIssuer: { ...typography.tiny, color: colors.muted, marginTop: 2 },
   certNumber: { ...typography.caption, color: colors.muted },
   photosBlock: { marginTop: spacing[5] },
   sectionHeading: { ...typography.h3, color: colors.ink[900], paddingHorizontal: spacing[4], marginBottom: spacing[3] },

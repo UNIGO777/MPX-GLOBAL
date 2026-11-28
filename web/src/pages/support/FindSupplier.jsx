@@ -135,7 +135,7 @@ export function FindSupplier() {
           <ol className="mt-3 space-y-3">
             {[
               ['Tell us what you need', 'The product, quantity and where it should go.'],
-              ['We find exporters', 'Our team matches your request with suppliers who make it.'],
+              ['We find suppliers', 'Our team matches your request with suppliers who make it.'],
               ['Chat directly', 'Each supplier we connect opens a chat in your inbox.'],
             ].map(([t, d], i) => (
               <li key={t} className="flex gap-3">
@@ -190,7 +190,7 @@ function RequestDrawer({ open, onClose, saving, error, onSubmit }) {
       onClose={close}
       icon={HandshakeIcon}
       title="Find me a supplier"
-      subtitle="Tell us what you need. Our team finds exporters who make it and connects you in chat."
+      subtitle="Tell us what you need. Our team finds suppliers who make it and connects you in chat."
       footer={
         <DrawerActions hint={missing ?? 'Ready to send'}>
           <Button variant="secondary" onClick={close} disabled={saving}>Cancel</Button>

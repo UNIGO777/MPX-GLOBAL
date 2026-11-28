@@ -37,7 +37,7 @@ export function FindSupplierScreen({ navigation }) {
       footer={<Button label="New request" icon="add" onPress={() => navigation.navigate('NewLead')} />}
     >
       <View style={styles.body}>
-        <Text style={styles.lead}>Tell us what you need — our team finds matching Indian exporters and connects you in chat.</Text>
+        <Text style={styles.lead}>Tell us what you need — our team finds matching Indian suppliers and connects you in chat.</Text>
         {!leads && !error ? <Spinner label="Loading…" /> : null}
         {error ? <ErrorState error={error} onRetry={load} /> : null}
         {leads && leads.length === 0 ? (

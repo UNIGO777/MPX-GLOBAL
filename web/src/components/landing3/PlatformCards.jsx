@@ -52,7 +52,7 @@ const CARDS = [
   {
     chip: 'Visibility',
     title: 'Sellers are visible from day one',
-    body: 'An exporter’s public profile goes live the moment they register. Verification adds the tick — it is not a gate to being found.',
+    body: 'A supplier’s public profile goes live the moment they register. Verification adds the tick — it is not a gate to being found.',
     ratio: 'aspect-[5/4]',
     tone: 'from-ink-800 via-ink-900 to-primary-900',
     image: '/card-visibility.jpg',

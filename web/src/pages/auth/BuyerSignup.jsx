@@ -104,7 +104,7 @@ export function BuyerSignup() {
       sub="Create a buyer account and start finding suppliers today. It's free, and you can use the platform straight away."
       bullets={[
         'Verified suppliers carry a visible tick',
-        'Message exporters directly, no middlemen',
+        'Message suppliers directly, no middlemen',
         'Suppliers across 20+ export categories',
       ]}
       footNote="Already trading with India? You'll feel at home."

@@ -103,7 +103,7 @@ export function SignupAccountScreen({ navigation, route }) {
       eyebrow="STEP 1 OF 4"
       title="Create account"
       subtitle={`Start trading on MPX Global as ${
-        portal === 'buyer' ? 'a buyer' : 'an exporter'
+        portal === 'buyer' ? 'a buyer' : 'a supplier'
       }.`}
       onBack={() => navigation.goBack()}
       footer={<Button label="Continue" onPress={next} loading={submitting} />}

@@ -39,7 +39,7 @@ const AUDIENCES = [
     tab: 'I’m a buyer',
     Icon: SearchIcon,
     eyebrow: 'For buyers',
-    title: 'Source from verified Indian exporters',
+    title: 'Source from verified Indian suppliers',
     points: [
       'A person on our team checked every verified company’s documents',
       'Enquire and chat directly with the supplier — no brokers',

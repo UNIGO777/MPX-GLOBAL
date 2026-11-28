@@ -141,7 +141,7 @@ export function LoginScreen({ navigation, route }) {
 
       <View style={styles.footerLinks}>
         <Text style={styles.footerText}>
-          {portal === 'buyer' ? "Don't have a buyer account?" : "Don't have an exporter account?"}
+          {portal === 'buyer' ? "Don't have a buyer account?" : "Don't have a supplier account?"}
         </Text>
         <Pressable
           onPress={() => navigation.navigate('SignupAccount', { portal })}

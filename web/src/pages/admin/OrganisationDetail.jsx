@@ -184,7 +184,7 @@ function Stat({ to, value, label, Icon, tone = 'default' }) {
   );
 }
 
-const SIDE_LABEL = { buyer: 'Buyer', exporter: 'Exporter' };
+const SIDE_LABEL = { buyer: 'Buyer', exporter: 'Supplier' };
 
 // Plain-English names for the identity fields nothing collects yet — the list
 // used to print the raw keys ("registrationNumber, taxId") to staff.
@@ -299,7 +299,7 @@ export function OrganisationDetail() {
       />
     ),
     <Stat key="cb" to={cp(`/admin/conversations?orgId=${header.id}&side=buyer`)} value={chats.asBuyer ?? 0} label="Chats as buyer" Icon={ChatIcon} />,
-    <Stat key="ce" to={cp(`/admin/conversations?orgId=${header.id}&side=exporter`)} value={chats.asExporter ?? 0} label="Chats as exporter" Icon={ChatIcon} />,
+    <Stat key="ce" to={cp(`/admin/conversations?orgId=${header.id}&side=exporter`)} value={chats.asExporter ?? 0} label="Chats as supplier" Icon={ChatIcon} />,
     buyerActivity && (
       <Stat key="enq" to={cp(`/admin/conversations?orgId=${header.id}&side=buyer`)} value={buyerActivity.enquiriesSent ?? 0} label="Enquiries sent" Icon={ChatIcon} />
     ),
@@ -383,7 +383,7 @@ export function OrganisationDetail() {
                   </span>
                 )}
                 <span className="inline-flex items-center whitespace-nowrap rounded-full bg-ink-100 px-3 py-1 text-[12.5px] font-medium text-ink-700">
-                  {sides.both ? 'Buyer + Exporter' : sides.exporter ? 'Exporter' : sides.buyer ? 'Buyer' : 'No side'}
+                  {sides.both ? 'Buyer + Supplier' : sides.exporter ? 'Supplier' : sides.buyer ? 'Buyer' : 'No side'}
                 </span>
               </div>
             </div>
@@ -705,7 +705,7 @@ export function OrganisationDetail() {
           <Section title="Sides" icon={TagIcon}>
             <dl>
               <Row label="Buyer">{sides.buyer ? 'Enabled' : <span className="text-ink-500">Not enabled</span>}</Row>
-              <Row label="Exporter">{sides.exporter ? 'Enabled' : <span className="text-ink-500">Not enabled</span>}</Row>
+              <Row label="Supplier">{sides.exporter ? 'Enabled' : <span className="text-ink-500">Not enabled</span>}</Row>
               <Row label="Signed up">{sides.signupAt ? formatDate(sides.signupAt) : null}</Row>
               <Row label="Claims">
                 {/* D7 is built — each claim says who joined and HOW (2026-09-24;
